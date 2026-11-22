@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Sunday, November 22, 2026</title>
+      <description>Covering: "Joi-Marie McKenzie | BI Today" &lt;newsletter@email.businessinsider.com&gt;</description>
+      <pubDate>Sun, 22 Nov 2026 06:35:30 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-11-22</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-11-22.m4a" type="audio/mp4" length="1070107"/>
+    </item>
+    <item>
       <title>Finance Digest — Saturday, November 21, 2026</title>
       <description>Covering: "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, "Alistair Barr | AI Insider" &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;</description>
       <pubDate>Sat, 21 Nov 2026 06:41:22 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Fri, 25 Sep 2026 06:38:22 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-09-25</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-25.m4a" type="audio/mp4" length="2132747"/>
-    </item>
-    <item>
-      <title>Finance Digest — Thursday, September 24, 2026</title>
-      <description>Covering: Institute for Fiscal Studies &lt;events@news.ifs.org.uk&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Matt Levine &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, International Monetary Fund &lt;content@updates.imf.org&gt;, Baillie Gifford &lt;james.budden@bailliegifford.info&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
-      <pubDate>Thu, 24 Sep 2026 06:35:50 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-09-24</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-24.m4a" type="audio/mp4" length="1369435"/>
     </item>
   </channel>
 </rss>
