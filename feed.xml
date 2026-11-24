@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Tuesday, November 24, 2026</title>
+      <description>Covering: CoinDesk &lt;newsletters@coindesk.com&gt;, M-RCBG &lt;mrcbg@comms.hks.harvard.edu&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;</description>
+      <pubDate>Tue, 24 Nov 2026 06:37:59 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-11-24</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-11-24.m4a" type="audio/mp4" length="1003439"/>
+    </item>
+    <item>
       <title>Finance Digest — Monday, November 23, 2026</title>
       <description>Covering: John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, "Joi-Marie McKenzie | BI Today" &lt;newsletter@email.businessinsider.com&gt;, "Steve Russolillo | BI Today" &lt;newsletter@email.businessinsider.com&gt;</description>
       <pubDate>Mon, 23 Nov 2026 06:33:58 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sun, 27 Sep 2026 06:38:54 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-09-27</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-27.m4a" type="audio/mp4" length="1916838"/>
-    </item>
-    <item>
-      <title>Finance Digest — Saturday, September 26, 2026</title>
-      <description>Covering: Business Insider &lt;newsletter@email.businessinsider.com&gt;, Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, Fintech Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Baillie Gifford &lt;james.budden@bailliegifford.info&gt;</description>
-      <pubDate>Sat, 26 Sep 2026 06:42:56 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-09-26</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-26.m4a" type="audio/mp4" length="1207556"/>
     </item>
   </channel>
 </rss>
