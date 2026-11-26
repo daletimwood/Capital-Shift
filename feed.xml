@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Thursday, November 26, 2026</title>
+      <description>Covering: John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 06:44:04 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-11-26</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-11-26.m4a" type="audio/mp4" length="1917839"/>
+    </item>
+    <item>
       <title>Finance Digest — Wednesday, November 25, 2026</title>
       <description>Covering: Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
       <pubDate>Wed, 25 Nov 2026 06:53:11 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 29 Sep 2026 06:50:38 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-09-29</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-29.m4a" type="audio/mp4" length="3077491"/>
-    </item>
-    <item>
-      <title>Finance Digest — Monday, September 28, 2026</title>
-      <description>Covering: Fintech Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
-      <pubDate>Mon, 28 Sep 2026 06:38:47 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-09-28</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-09-28.m4a" type="audio/mp4" length="1872667"/>
     </item>
   </channel>
 </rss>
