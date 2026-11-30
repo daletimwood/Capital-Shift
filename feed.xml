@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Monday, November 30, 2026</title>
+      <description>Covering: "Steve Russolillo | BI Today" &lt;newsletter@email.businessinsider.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;</description>
+      <pubDate>Mon, 30 Nov 2026 06:27:36 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-11-30</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-11-30.m4a" type="audio/mp4" length="1297664"/>
+    </item>
+    <item>
       <title>Finance Digest — Saturday, November 28, 2026</title>
       <description>Covering: Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;</description>
       <pubDate>Sat, 28 Nov 2026 06:41:00 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Fri, 02 Oct 2026 10:27:52 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-02</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-02.m4a" type="audio/mp4" length="2000876"/>
-    </item>
-    <item>
-      <title>Finance Digest — Thursday, October 1, 2026</title>
-      <description>Covering: "Forbes | CEO" &lt;forbes@email.forbes.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Matt Levine &lt;noreply@news.bloomberg.com&gt;, Baillie Gifford &lt;james.budden@bailliegifford.info&gt;</description>
-      <pubDate>Thu, 01 Oct 2026 06:51:15 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-01</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-01.m4a" type="audio/mp4" length="1942604"/>
     </item>
   </channel>
 </rss>
