@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Thursday, December 3, 2026</title>
+      <description>Covering: Business Insider &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 06:31:56 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-12-03</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-12-03.m4a" type="audio/mp4" length="1086774"/>
+    </item>
+    <item>
       <title>Finance Digest — Wednesday, December 2, 2026</title>
       <description>Covering: M-RCBG &lt;mrcbg@comms.hks.harvard.edu&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, "Dan DeFrancesco | BI Today" &lt;newsletter@email.businessinsider.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;</description>
       <pubDate>Wed, 02 Dec 2026 06:42:31 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Mon, 05 Oct 2026 06:34:58 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-05</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-05.m4a" type="audio/mp4" length="2208193"/>
-    </item>
-    <item>
-      <title>Finance Digest — Sunday, October 4, 2026</title>
-      <description>Covering: Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;</description>
-      <pubDate>Sun, 04 Oct 2026 09:20:50 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-04</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-04.m4a" type="audio/mp4" length="1195102"/>
     </item>
   </channel>
 </rss>
