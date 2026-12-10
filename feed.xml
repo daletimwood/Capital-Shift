@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Thursday, December 10, 2026</title>
+      <description>Covering: Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 06:42:12 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-12-10</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-12-10.m4a" type="audio/mp4" length="1740268"/>
+    </item>
+    <item>
       <title>Finance Digest — Wednesday, December 9, 2026</title>
       <description>Covering: Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;</description>
       <pubDate>Wed, 09 Dec 2026 06:48:07 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Fri, 09 Oct 2026 12:00:00 +0100</pubDate>
       <guid isPermaLink="false">finance-special-fsb-backstop-2026-10-09</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/special-2026-10-09-fsb-backstop.m4a" type="audio/mp4" length="3617471"/>
-    </item>
-    <item>
-      <title>Finance Digest — Friday, October 9, 2026</title>
-      <description>Covering: Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, Matt Levine &lt;noreply@news.bloomberg.com&gt;, "Inside/VC" &lt;insidevc@mail.beehiiv.com&gt;, CNBC Disruptors &lt;disruptor50@cnbc.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;</description>
-      <pubDate>Fri, 09 Oct 2026 06:39:37 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-09</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-09.m4a" type="audio/mp4" length="2274696"/>
     </item>
   </channel>
 </rss>
