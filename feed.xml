@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Friday, December 11, 2026</title>
+      <description>Covering: Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, CNBC Disruptors &lt;disruptor50@cnbc.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 06:38:25 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-12-11</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-12-11.m4a" type="audio/mp4" length="1338675"/>
+    </item>
+    <item>
       <title>Finance Digest — Thursday, December 10, 2026</title>
       <description>Covering: Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;</description>
       <pubDate>Thu, 10 Dec 2026 06:42:12 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 10 Oct 2026 06:42:40 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-10</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-10.m4a" type="audio/mp4" length="1495973"/>
-    </item>
-    <item>
-      <title>Special Episode — Who Funds a Failing Bank on Monday Morning?, Friday, October 9, 2026</title>
-      <description>The FSB's peer review of public backstop funding for banks in resolution: solvency vs liquidity, bank runs, moral hazard, and why only four of nineteen jurisdictions are fully compliant.</description>
-      <pubDate>Fri, 09 Oct 2026 12:00:00 +0100</pubDate>
-      <guid isPermaLink="false">finance-special-fsb-backstop-2026-10-09</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/special-2026-10-09-fsb-backstop.m4a" type="audio/mp4" length="3617471"/>
     </item>
   </channel>
 </rss>
