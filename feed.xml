@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Saturday, December 12, 2026</title>
+      <description>Covering: Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 06:42:50 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-12-12</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-12-12.m4a" type="audio/mp4" length="1460930"/>
+    </item>
+    <item>
       <title>Finance Digest — Friday, December 11, 2026</title>
       <description>Covering: Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, CNBC Disruptors &lt;disruptor50@cnbc.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;</description>
       <pubDate>Fri, 11 Dec 2026 06:38:25 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sun, 11 Oct 2026 06:32:39 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-11</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-11.m4a" type="audio/mp4" length="1917840"/>
-    </item>
-    <item>
-      <title>Finance Digest — Saturday, October 10, 2026</title>
-      <description>Covering: Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Matt Levine &lt;noreply@news.bloomberg.com&gt;</description>
-      <pubDate>Sat, 10 Oct 2026 06:42:40 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-10</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-10.m4a" type="audio/mp4" length="1495973"/>
     </item>
   </channel>
 </rss>
