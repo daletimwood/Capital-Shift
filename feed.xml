@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Friday, December 18, 2026</title>
+      <description>Covering: CNBC Disruptors &lt;disruptor50@cnbc.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;, Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 06:43:41 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2026-12-18</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-12-18.m4a" type="audio/mp4" length="3886118"/>
+    </item>
+    <item>
       <title>Finance Digest — Thursday, December 17, 2026</title>
       <description>Covering: Matt Levine at Bloomberg Opinion &lt;noreply@news.bloomberg.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, CoinDesk Daybook &lt;newsletters@coindesk.com&gt;, CoinDesk Headlines &lt;newsletters@coindesk.com&gt;</description>
       <pubDate>Thu, 17 Dec 2026 06:29:17 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Sat, 17 Oct 2026 06:37:37 +0100</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-17</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-17.m4a" type="audio/mp4" length="3017512"/>
-    </item>
-    <item>
-      <title>Finance Digest — Friday, October 16, 2026</title>
-      <description>Covering: Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, "Inside/VC" &lt;insidevc@mail.beehiiv.com&gt;, Matt Levine &lt;noreply@news.bloomberg.com&gt;, Institute for Fiscal Studies &lt;updates@news.ifs.org.uk&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;, CNBC Disruptors &lt;disruptor50@cnbc.com&gt;, Bloomberg Politics &lt;noreply@news.bloomberg.com&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 06:34:29 +0100</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-16</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-16.m4a" type="audio/mp4" length="3070516"/>
     </item>
   </channel>
 </rss>
