@@ -11,6 +11,13 @@
     <itunes:category text="Business"/>
     <itunes:category text="Investing"/>
     <item>
+      <title>Finance Digest — Saturday, January 2, 2027</title>
+      <description>Covering: CoinDesk Headlines &lt;newsletters@coindesk.com&gt;, Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, Bloomberg &lt;subscriptions@message.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;</description>
+      <pubDate>Sat, 02 Jan 2027 06:24:56 +0000</pubDate>
+      <guid isPermaLink="false">finance-digest-2027-01-02</guid>
+      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2027-01-02.m4a" type="audio/mp4" length="1143392"/>
+    </item>
+    <item>
       <title>Finance Digest — Thursday, December 31, 2026</title>
       <description>Covering: Dan DeFrancesco | BI Today &lt;newsletter@email.businessinsider.com&gt;, Alistair Barr | AI Insider &lt;newsletter@email.businessinsider.com&gt;</description>
       <pubDate>Thu, 31 Dec 2026 06:38:14 +0000</pubDate>
@@ -422,13 +429,6 @@
       <pubDate>Tue, 27 Oct 2026 06:33:47 +0000</pubDate>
       <guid isPermaLink="false">finance-digest-2026-10-27</guid>
       <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-27.m4a" type="audio/mp4" length="2009745"/>
-    </item>
-    <item>
-      <title>Finance Digest — Monday, October 26, 2026</title>
-      <description>Covering: Brainfood by Simon Taylor &lt;sytaylor@mail.beehiiv.com&gt;, John Authers at Bloomberg &lt;noreply@news.bloomberg.com&gt;, Business Insider &lt;newsletter@email.businessinsider.com&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 06:28:15 +0000</pubDate>
-      <guid isPermaLink="false">finance-digest-2026-10-26</guid>
-      <enclosure url="https://pub-4f582366954141c791be8307132b3c52.r2.dev/finance/episodes/finance-2026-10-26.m4a" type="audio/mp4" length="2019430"/>
     </item>
   </channel>
 </rss>
